@@ -372,6 +372,15 @@ footer a:hover{color:var(--red)}
   #cookie-banner { padding:1.2rem 1.5rem; }
   .cookie-text { font-size:.78rem; }
 }
+
+#darky{background:var(--bd);color:var(--white);padding:4rem 5rem;display:grid;grid-template-columns:1.25fr 1fr;gap:3.5rem;align-items:center}
+#darky .stag{color:#fff}#darky h2{font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(2.4rem,4.2vw,3.8rem);line-height:1.1;text-transform:uppercase;margin-bottom:1.2rem}
+#darky h2 span{color:var(--red)}#darky p{font-size:1.05rem;line-height:1.6;color:rgba(255,255,255,.85);max-width:34rem}
+.dlist{display:grid;gap:.9rem;margin:1.6rem 0 2rem}.dlist div{background:#fff;color:var(--bd);border-radius:14px;padding:1rem 1.4rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.dlist b{font-family:'Anton',sans-serif;font-weight:400;font-size:1.5rem;letter-spacing:.02em}.dlist span{font-size:.95rem}
+.dnote{font-size:.78rem!important;color:rgba(255,255,255,.6)!important;margin-top:1.2rem}
+.dimgs{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.dimgs img{width:100%;height:100%;min-height:340px;object-fit:cover;border-radius:18px;display:block}
+@media(max-width:900px){#darky{grid-template-columns:1fr;padding:3.5rem 1.5rem;gap:2rem}.dimgs img{min-height:220px}}
 </style>
 <!-- Facebook SDK -->
 <div id="fb-root"></div>
@@ -415,6 +424,22 @@ footer a:hover{color:var(--red)}
     <div><b>Blanka Slavíková</b><span>Vaše cestovní poradkyně</span></div>
   </div>
 </section>
+
+<section id="darky">
+  <div>
+    <div class="stag">Vánoční akce do 31. 12. 2026</div>
+    <h2>K dovolené vám <span>přibalíme dárek</span></h2>
+    <p>Objednejte si dovolenou do konce roku a od Blanky dostanete praktického parťáka na cestu od české značky UTITA. Jakákoli destinace, jakýkoli termín.</p>
+    <div class="dlist">
+      <div><b>Nad 60 000 Kč</b><span>organizér na doklady PASO, vzor podle vašeho výběru</span></div>
+      <div><b>Nad 100 000 Kč</b><span>organizér PASO + univerzální obal BALO</span></div>
+    </div>
+    <a class="btnr" href="#contact" data-lm="Vánoční akce – dárek k dovolené (PASO / PASO + BALO)">Chci dovolenou s dárkem</a>
+    <p class="dnote">Platí pro objednávky od 7. 12. do 31. 12. 2026. Počítá se cena celé objednávky, termín odjezdu je libovolný. Dárek dodáme dodatečně.</p>
+  </div>
+  <div class="dimgs"><img src="darek-paso.jpg" alt="Organizér na doklady UTITA PASO v ruce na letišti" loading="lazy"/><img src="darek-balo.jpg" alt="Organizér UTITA PASO u bazénu" loading="lazy"/></div>
+</section>
+<script>(function(){if(new Date()>new Date('2027-01-01T00:00:00')){var s=document.getElementById('darky');if(s)s.remove();}})();</script>
 
 <section id="problem" class="sp">
   <div class="stag reveal">Znáte to?</div>
